@@ -1,0 +1,90 @@
+:root {
+  /* =========================
+     Color Palette (Premium)
+     ========================= */
+  
+  /* Brand Colors */
+  --color-primary: #4F46E5;       /* Indigo 600 */
+  --color-primary-hover: #4338CA; /* Indigo 700 */
+  --color-primary-light: #E0E7FF; /* Indigo 100 */
+
+  --color-secondary: #0EA5E9;       /* Sky 500 */
+  --color-secondary-hover: #0284C7; /* Sky 600 */
+
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-info: #3B82F6;
+
+  /* Neutrals (Light Mode Default) */
+  --color-bg-body: #F3F4F6;      /* Cool Gray 100 */
+  --color-bg-surface: #FFFFFF;
+  --color-bg-surface-hover: #F9FAFB;
+  
+  --color-text-main: #111827;    /* Gray 900 */
+  --color-text-muted: #6B7280;   /* Gray 500 */
+  --color-border: #E5E7EB;       /* Gray 200 */
+
+  /* =========================
+     Typography
+     ========================= */
+  --font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+  --font-weight-extrabold: 700;
+
+  /* =========================
+     Spacing & Layout
+     ========================= */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+
+  --header-height: 64px;
+  --sidebar-width: 260px;
+  --sidebar-width-collapsed: 72px;
+
+  /* =========================
+     Effects (Shadows, Radius)
+     ========================= */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+}
+
+/* Dark Mode Overrides (Class-based or System-preference) */
+[data-theme="dark"] {
+  --color-bg-body: #0F172A;      /* Slate 900 */
+  --color-bg-surface: #1E293B;   /* Slate 800 */
+  --color-bg-surface-hover: #334155;
+
+  --color-text-main: #F9FAFB;    /* Gray 50 */
+  --color-text-muted: #9CA3AF;   /* Gray 400 */
+  --color-border: #334155;       /* Slate 700 */
+
+  --color-primary-light: #312E81; /* Indigo 900 */
+}

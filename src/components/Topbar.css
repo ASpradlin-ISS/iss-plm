@@ -1,0 +1,126 @@
+.topbar {
+    height: var(--header-height);
+    background-color: var(--color-bg-surface);
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--spacing-6);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+}
+
+.menu-btn {
+    color: var(--color-primary);
+    margin-right: var(--spacing-4);
+    display: none;
+    /* Desktop default */
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: var(--color-bg-body);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-2) var(--spacing-4);
+    width: 300px;
+    transition: width var(--transition-normal);
+}
+
+.search-bar:focus-within {
+    width: 400px;
+    box-shadow: 0 0 0 2px var(--color-primary-light);
+}
+
+.search-icon {
+    color: var(--color-text-muted);
+    margin-right: var(--spacing-2);
+}
+
+.search-bar input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    outline: none;
+    color: var(--color-text-main);
+    font-size: var(--font-size-sm);
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+.action-btn {
+    padding: var(--spacing-2);
+    color: var(--color-text-muted);
+    border-radius: var(--radius-full);
+    transition: color var(--transition-fast), background-color var(--transition-fast);
+    position: relative;
+}
+
+.action-btn:hover {
+    color: var(--color-primary);
+    background-color: var(--color-bg-body);
+}
+
+.badge-container .badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--color-danger);
+    color: white;
+    font-size: 0.65rem;
+    font-weight: bold;
+    padding: 1px 4px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-bg-surface);
+}
+
+.divider {
+    width: 1px;
+    height: 24px;
+    background-color: var(--color-border);
+    margin: 0 var(--spacing-2);
+}
+
+.profile-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+.profile-name {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-medium);
+    display: none;
+}
+
+.profile-img {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--color-bg-body);
+}
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+    .profile-name {
+        display: block;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .search-bar {
+        display: none;
+        /* Hide on small screens for simplicty */
+    }
+}
